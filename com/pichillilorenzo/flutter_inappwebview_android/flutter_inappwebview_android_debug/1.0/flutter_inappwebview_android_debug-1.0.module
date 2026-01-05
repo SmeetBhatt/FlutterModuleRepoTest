@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.pichillilorenzo.flutter_inappwebview_android",
+    "module": "flutter_inappwebview_android_debug",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "debugVariantDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_inappwebview_android_debug-1.0.aar",
+          "url": "flutter_inappwebview_android_debug-1.0.aar",
+          "size": 552960,
+          "sha512": "61ac078532fbb02c5ea82122a18f85b857479096bc4fe344ed95ca58a69dce847258ed8549348c0ddf25b334007285d058ad82cd156b438f08ab7e057d03d4e5",
+          "sha256": "9f0e21119d5586f7b1430cb85c6f53edcc95e39c2981bad4c8cbcc775d7ef826",
+          "sha1": "dc487108a0697ea6b05508289ef845a0b58228c6",
+          "md5": "3a5917d9e5b5db941426edcfcfa694ff"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "androidx.webkit",
+          "module": "webkit",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "androidx.browser",
+          "module": "browser",
+          "version": {
+            "requires": "1.8.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "androidx.swiperefreshlayout",
+          "module": "swiperefreshlayout",
+          "version": {
+            "requires": "1.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_inappwebview_android_debug-1.0.aar",
+          "url": "flutter_inappwebview_android_debug-1.0.aar",
+          "size": 552960,
+          "sha512": "61ac078532fbb02c5ea82122a18f85b857479096bc4fe344ed95ca58a69dce847258ed8549348c0ddf25b334007285d058ad82cd156b438f08ab7e057d03d4e5",
+          "sha256": "9f0e21119d5586f7b1430cb85c6f53edcc95e39c2981bad4c8cbcc775d7ef826",
+          "sha1": "dc487108a0697ea6b05508289ef845a0b58228c6",
+          "md5": "3a5917d9e5b5db941426edcfcfa694ff"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_inappwebview_android_debug-1.0-sources.jar",
+          "url": "flutter_inappwebview_android_debug-1.0-sources.jar",
+          "size": 231800,
+          "sha512": "c965f3a293fc441acefe46c5322d524c966dbafe6af5857ed8c469271ab2558f0bb995ad0be5db4f6caf475c1e393a7b7477069d5af23a7faa6ea03b9f2c6858",
+          "sha256": "c74f1531aeefa40b704fa2698110616dbf38b10ad22ee9b08a97a16a66a3611e",
+          "sha1": "6acbdf380fa462d9c7135700382b570e0faa1a91",
+          "md5": "3d677da3f858649533948f1102799261"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_inappwebview_android_debug-1.0-javadoc.jar",
+          "url": "flutter_inappwebview_android_debug-1.0-javadoc.jar",
+          "size": 1169926,
+          "sha512": "615b14d9f1c83bc883e38bb9897474e59c55c54b31ec6418e42334890518af3419f8e1fa41b5e7b0877609603cac6253e99ffbbc5691f7f585b771bc5fcd861d",
+          "sha256": "0d450c670978eb0499549fa0b29de2e57a3f59df044b46e279a9d83444a537e1",
+          "sha1": "30e78abf755453c1d0430ec6de737ad24988cf24",
+          "md5": "ef2d9b49b50914c6e0770d9f59aa485b"
+        }
+      ]
+    }
+  ]
+}

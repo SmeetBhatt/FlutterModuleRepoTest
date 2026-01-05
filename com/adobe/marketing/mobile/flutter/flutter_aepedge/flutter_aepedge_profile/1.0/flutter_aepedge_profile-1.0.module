@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.adobe.marketing.mobile.flutter.flutter_aepedge",
+    "module": "flutter_aepedge_profile",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "profileVariantProfileApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile",
+          "module": "edge",
+          "version": {
+            "requires": "3.+"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_aepedge_profile-1.0.aar",
+          "url": "flutter_aepedge_profile-1.0.aar",
+          "size": 20101,
+          "sha512": "343b6ab0af4ab5040ebf67272bf239e4ede095ed5e8a34bac87d634d06986b3beaecc544b3ad1a0301b5b99c90b00d4fe4f753083ac0464fb2b316437dae2b56",
+          "sha256": "f1931e57eaf3241a8af8c1665f1c32dd55384630f71e0b14d2941720e3ca82c4",
+          "sha1": "d35b07bfe8e374077e518500905f5fca4cca3efe",
+          "md5": "e093ff65c8f7d19439327a989e87dbe6"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile.flutter.flutter_aepcore",
+          "module": "flutter_aepcore_profile",
+          "version": {
+            "requires": "1.0"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile.flutter.flutter_aepedgeidentity",
+          "module": "flutter_aepedgeidentity_profile",
+          "version": {
+            "requires": "1.0"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile",
+          "module": "edge",
+          "version": {
+            "requires": "3.+"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_aepedge_profile-1.0.aar",
+          "url": "flutter_aepedge_profile-1.0.aar",
+          "size": 20101,
+          "sha512": "343b6ab0af4ab5040ebf67272bf239e4ede095ed5e8a34bac87d634d06986b3beaecc544b3ad1a0301b5b99c90b00d4fe4f753083ac0464fb2b316437dae2b56",
+          "sha256": "f1931e57eaf3241a8af8c1665f1c32dd55384630f71e0b14d2941720e3ca82c4",
+          "sha1": "d35b07bfe8e374077e518500905f5fca4cca3efe",
+          "md5": "e093ff65c8f7d19439327a989e87dbe6"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_aepedge_profile-1.0-sources.jar",
+          "url": "flutter_aepedge_profile-1.0-sources.jar",
+          "size": 5581,
+          "sha512": "b7ac2c1229bfe690fadbdbff099a0003f7b8ac801fff72bfd88137c8b6799ac9a1f1b49a5e73336df497c5adfabd203df5d0162da54680ca1666af435bbdaab5",
+          "sha256": "5c5a2f1d0c01280f7f17828737d4172f1d04d2b9d8c06904a3c1a0f91632d9b3",
+          "sha1": "840d4197dfefc39935b45b3fa0b51c342fe5da16",
+          "md5": "85332378ea19e569b7e2d6a529b34a9c"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_aepedge_profile-1.0-javadoc.jar",
+          "url": "flutter_aepedge_profile-1.0-javadoc.jar",
+          "size": 266924,
+          "sha512": "eaafe9138697e4be37f150845c3b5269b3747d34329f1628e7ade020d47cf591657e5153e0cb7465b47a7019f34de23e22e09bea63060e1cd8dd35924916dbac",
+          "sha256": "176514d1ce13e80646313e9203cb3e3ad41da4cad05b42cd62ac71768f886760",
+          "sha1": "5c278cd3e84b5703dd221759feb7e617ddf38b8b",
+          "md5": "1642ef73efcd1d743089fa98ddd42232"
+        }
+      ]
+    }
+  ]
+}

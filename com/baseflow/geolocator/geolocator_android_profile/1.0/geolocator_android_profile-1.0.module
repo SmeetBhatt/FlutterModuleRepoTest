@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.baseflow.geolocator",
+    "module": "geolocator_android_profile",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "profileVariantProfileApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "geolocator_android_profile-1.0.aar",
+          "url": "geolocator_android_profile-1.0.aar",
+          "size": 61944,
+          "sha512": "6ff79567037c9f533953c333765a60ac497a76cc15e1db0801f48d07e653e0998a5e6a736e284114a3a522a7b47d403a2b3f3d1680a277a6ff88b24add9aedd2",
+          "sha256": "0c76c9aa24a66ff2468171c31f76808b8a12cb9a242ff6b9bad3ae5028d800e6",
+          "sha1": "4a07fcdf16c8dacf7c85d9647a80054441a0b5d8",
+          "md5": "aa17beeb6fca45e69a40db8430a56ff3"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-location",
+          "version": {
+            "requires": "21.2.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.13.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "geolocator_android_profile-1.0.aar",
+          "url": "geolocator_android_profile-1.0.aar",
+          "size": 61944,
+          "sha512": "6ff79567037c9f533953c333765a60ac497a76cc15e1db0801f48d07e653e0998a5e6a736e284114a3a522a7b47d403a2b3f3d1680a277a6ff88b24add9aedd2",
+          "sha256": "0c76c9aa24a66ff2468171c31f76808b8a12cb9a242ff6b9bad3ae5028d800e6",
+          "sha1": "4a07fcdf16c8dacf7c85d9647a80054441a0b5d8",
+          "md5": "aa17beeb6fca45e69a40db8430a56ff3"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "geolocator_android_profile-1.0-sources.jar",
+          "url": "geolocator_android_profile-1.0-sources.jar",
+          "size": 32230,
+          "sha512": "67c300fd40d29985034b01acb5dcf4eaf08a21255882dd76465b6a635fd413c37868bb7167bda852c462d6f91c6caf7d6c34bb8647b8562595651165722679f6",
+          "sha256": "cb02b0dbea558a65d21b20b778c75e269280a88db6b1a447645ea5cc9559d3dc",
+          "sha1": "2cdf63161c9da69997c35c09b2299d7ec03585d8",
+          "md5": "21fdfe1fc6695792c31d5a25cc45cdeb"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "geolocator_android_profile-1.0-javadoc.jar",
+          "url": "geolocator_android_profile-1.0-javadoc.jar",
+          "size": 391819,
+          "sha512": "96e102225e52fee1b1e7efeb2c2461dbbf91c2a9945332a80f9d3a491780703b313b5e5fd16e7798257ecf4e9ab6171a82cf8fbf1e2f51d77205bfa1e0e3af13",
+          "sha256": "5c569420b96cfd373e6459a083031bb8a73f6ca557622dfac1085c44ab196d27",
+          "sha1": "ed59f8b5d1fca6a2ac501b8108b8842bc5ddc3e5",
+          "md5": "f0c467a9a39669008ad478e30f2424b1"
+        }
+      ]
+    }
+  ]
+}

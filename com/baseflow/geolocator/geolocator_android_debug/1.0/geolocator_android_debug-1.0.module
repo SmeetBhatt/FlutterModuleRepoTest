@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.baseflow.geolocator",
+    "module": "geolocator_android_debug",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "debugVariantDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "geolocator_android_debug-1.0.aar",
+          "url": "geolocator_android_debug-1.0.aar",
+          "size": 65166,
+          "sha512": "114e0c8b56532fb714c88f903abddd9ecd669208afbf2316ef4d4f085de81433802c1d0aeeee405dc77cb6191468ea2efad58aa354f16a0fd1a57f38887b25ac",
+          "sha256": "483e1065765707d14c131c55f96088c8de65817f012091402f39f408b8118013",
+          "sha1": "44bb24a6f81788189dd2c11424b2e2be93f2d68b",
+          "md5": "ac113540655dcdc0f04f7880d34dd295"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-location",
+          "version": {
+            "requires": "21.2.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.13.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "geolocator_android_debug-1.0.aar",
+          "url": "geolocator_android_debug-1.0.aar",
+          "size": 65166,
+          "sha512": "114e0c8b56532fb714c88f903abddd9ecd669208afbf2316ef4d4f085de81433802c1d0aeeee405dc77cb6191468ea2efad58aa354f16a0fd1a57f38887b25ac",
+          "sha256": "483e1065765707d14c131c55f96088c8de65817f012091402f39f408b8118013",
+          "sha1": "44bb24a6f81788189dd2c11424b2e2be93f2d68b",
+          "md5": "ac113540655dcdc0f04f7880d34dd295"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "geolocator_android_debug-1.0-sources.jar",
+          "url": "geolocator_android_debug-1.0-sources.jar",
+          "size": 32242,
+          "sha512": "231318d329998168b35cc259a676c31aa77dadad68f1c2b01902bc716954ba4c7ea60de3ab138f787d5a9650e45a2b9b7742ee1715a2b2f0792238db62d78b31",
+          "sha256": "7ba59263f680ab90663c129f6395a407ccf3a32538e4583517aad37e1fbd822b",
+          "sha1": "83b8930c70b57bd740f07ae7407edfc4be465724",
+          "md5": "20a6980f64f9489a25a54f25874454df"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "geolocator_android_debug-1.0-javadoc.jar",
+          "url": "geolocator_android_debug-1.0-javadoc.jar",
+          "size": 391819,
+          "sha512": "96e102225e52fee1b1e7efeb2c2461dbbf91c2a9945332a80f9d3a491780703b313b5e5fd16e7798257ecf4e9ab6171a82cf8fbf1e2f51d77205bfa1e0e3af13",
+          "sha256": "5c569420b96cfd373e6459a083031bb8a73f6ca557622dfac1085c44ab196d27",
+          "sha1": "ed59f8b5d1fca6a2ac501b8108b8842bc5ddc3e5",
+          "md5": "f0c467a9a39669008ad478e30f2424b1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dynatrace.android.agent",
+    "module": "dynatrace_flutter_plugin_debug",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "debugVariantDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dynatrace_flutter_plugin_debug-1.0.aar",
+          "url": "dynatrace_flutter_plugin_debug-1.0.aar",
+          "size": 12696,
+          "sha512": "4dfbdd3f35494540e8786e7d41c6ba57ed170e4f0d392a47d6f95d94425c48ec7014446bcbde97a5e665f70344101fc561a3cc1adef115734f01d0437b3b0573",
+          "sha256": "4b07d197f3708c76c7599e1be0af22e89103cd326d56972818c65fd58d24d9d9",
+          "sha1": "9e96d98d0160407fdb9731b054a28f1d4225786c",
+          "md5": "e07c5bd137adc080870ff20875752dcb"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "com.dynatrace.agent",
+          "module": "agent-android",
+          "version": {
+            "requires": "8.301.1.1004"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dynatrace_flutter_plugin_debug-1.0.aar",
+          "url": "dynatrace_flutter_plugin_debug-1.0.aar",
+          "size": 12696,
+          "sha512": "4dfbdd3f35494540e8786e7d41c6ba57ed170e4f0d392a47d6f95d94425c48ec7014446bcbde97a5e665f70344101fc561a3cc1adef115734f01d0437b3b0573",
+          "sha256": "4b07d197f3708c76c7599e1be0af22e89103cd326d56972818c65fd58d24d9d9",
+          "sha1": "9e96d98d0160407fdb9731b054a28f1d4225786c",
+          "md5": "e07c5bd137adc080870ff20875752dcb"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dynatrace_flutter_plugin_debug-1.0-sources.jar",
+          "url": "dynatrace_flutter_plugin_debug-1.0-sources.jar",
+          "size": 6191,
+          "sha512": "9e1ecca4da32e28a871cbdba0684888b918c45680af3b491c895849c871719e4937426f351602c1ba4799f318d0c1df30e7322614a3c01f1ba65762ff9d660c9",
+          "sha256": "07ec5f06547b9db81f57a9b133ad146bf023d3f68471212ba26a7c20c043ef9a",
+          "sha1": "f2322c60b76b0e95a617ab8786782b9a7a92395b",
+          "md5": "40e16726e8f0c2c5b8185ed50616d4c6"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dynatrace_flutter_plugin_debug-1.0-javadoc.jar",
+          "url": "dynatrace_flutter_plugin_debug-1.0-javadoc.jar",
+          "size": 282228,
+          "sha512": "f06ff99a5dfae01093df87b44fdac8ff202ed9269e91b89c550187192c9217561537e84c0cf32cc21299fa7bb2641bc3dfc477c0d03d014003ff0a1785f8dcbf",
+          "sha256": "c1f0e491dec4c3774dc200ebacfaae1114364bce390ca5847f9413bdca4a6ddd",
+          "sha1": "e7a4b26dcad40981e3748df222ac25656d27b4d3",
+          "md5": "a385fcac1c11c7a123b3f6a5ce49c477"
+        }
+      ]
+    }
+  ]
+}

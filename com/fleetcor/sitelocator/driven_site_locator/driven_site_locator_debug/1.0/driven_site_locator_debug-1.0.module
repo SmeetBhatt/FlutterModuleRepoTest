@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.fleetcor.sitelocator.driven_site_locator",
+    "module": "driven_site_locator_debug",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "debugVariantDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.8.22"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "driven_site_locator_debug-1.0.aar",
+          "url": "driven_site_locator_debug-1.0.aar",
+          "size": 17514,
+          "sha512": "3b14d5fef0204b8ae1b496e6f9fe1e81e8a7c5075c4e1117e0cdf13c6dbfa3a3d3756bb0b4700046f07655c682e3b93b486c811bf65e83ae67035a7ea2f55a67",
+          "sha256": "69bc5c80b15c9692d69eae89f72f3327c551dae5405e13d1a74e96ab9c9c7c9c",
+          "sha1": "8ed1b22bf3a2573162ccf5120cd3580cacd98e3d",
+          "md5": "ff7221fada9ba623c991b85cba2d51b1"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "com.spencerccf.app_settings",
+          "module": "app_settings_debug",
+          "version": {
+            "requires": "1.0"
+          }
+        },
+        {
+          "group": "com.fleetcor.drivencommon.driven_common_sl_pkg",
+          "module": "driven_common_sl_pkg_debug",
+          "version": {
+            "requires": "1.0"
+          }
+        },
+        {
+          "group": "com.alexmiller.map_launcher",
+          "module": "map_launcher_debug",
+          "version": {
+            "requires": "1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.8.22"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "driven_site_locator_debug-1.0.aar",
+          "url": "driven_site_locator_debug-1.0.aar",
+          "size": 17514,
+          "sha512": "3b14d5fef0204b8ae1b496e6f9fe1e81e8a7c5075c4e1117e0cdf13c6dbfa3a3d3756bb0b4700046f07655c682e3b93b486c811bf65e83ae67035a7ea2f55a67",
+          "sha256": "69bc5c80b15c9692d69eae89f72f3327c551dae5405e13d1a74e96ab9c9c7c9c",
+          "sha1": "8ed1b22bf3a2573162ccf5120cd3580cacd98e3d",
+          "md5": "ff7221fada9ba623c991b85cba2d51b1"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "driven_site_locator_debug-1.0-sources.jar",
+          "url": "driven_site_locator_debug-1.0-sources.jar",
+          "size": 1927,
+          "sha512": "a4e17ca15cbdf8666f7abdaadea28650fa1397e94267a23f29319a362b0ef04c19c60957e7a81ae81efee4807ac6e5f7b18d651d7e6d43ddc79402c92e7f607e",
+          "sha256": "d409c8789264565487dc61d1156f364a7ed3ad599222918a4875ee24dfb3a42c",
+          "sha1": "d0a9831731ea990192570e840f126f9f40d45987",
+          "md5": "1183a186165587a65e7df363ec97891e"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "driven_site_locator_debug-1.0-javadoc.jar",
+          "url": "driven_site_locator_debug-1.0-javadoc.jar",
+          "size": 266698,
+          "sha512": "0e8a87ca78d1e3ab93bc2e34f32cafd6912c8399a2d982eb91757dfc3025d91a040621e171e810e737a2f6d2a456d238e74293a0cca4a9a3393f5abc461dca9e",
+          "sha256": "05ea8dcbf5d4c40b5ea87066cffd610b74dde9ba56f4ce77c795a36d7a92616a",
+          "sha1": "933aea208eb6ac98366fd0271fb706b9f9f3eaaf",
+          "md5": "673b44bc3468f8923755a329634f854e"
+        }
+      ]
+    }
+  ]
+}

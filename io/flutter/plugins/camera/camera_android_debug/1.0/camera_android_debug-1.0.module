@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.flutter.plugins.camera",
+    "module": "camera_android_debug",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "debugVariantDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "camera_android_debug-1.0.aar",
+          "url": "camera_android_debug-1.0.aar",
+          "size": 170381,
+          "sha512": "62fd5003a7e3b1331b6455c7599f6b647e11028c0631b6f3a2a758bc23b7017c80f7e07ecfba6b3d4c5735dd43dccaa66214ef69d1c58c650587f327d7133a5d",
+          "sha256": "2610833cf7079eeca8c1d9e920e676c454a3d5aa4e50946d62ee33e44b57aa2a",
+          "sha1": "6b81861e0967b3038f25643fef3731448003371e",
+          "md5": "ac9229a0c3751c097fb373508c344f44"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "io.flutter.plugins.flutter_plugin_android_lifecycle",
+          "module": "flutter_plugin_android_lifecycle_debug",
+          "version": {
+            "requires": "1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "camera_android_debug-1.0.aar",
+          "url": "camera_android_debug-1.0.aar",
+          "size": 170381,
+          "sha512": "62fd5003a7e3b1331b6455c7599f6b647e11028c0631b6f3a2a758bc23b7017c80f7e07ecfba6b3d4c5735dd43dccaa66214ef69d1c58c650587f327d7133a5d",
+          "sha256": "2610833cf7079eeca8c1d9e920e676c454a3d5aa4e50946d62ee33e44b57aa2a",
+          "sha1": "6b81861e0967b3038f25643fef3731448003371e",
+          "md5": "ac9229a0c3751c097fb373508c344f44"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "camera_android_debug-1.0-sources.jar",
+          "url": "camera_android_debug-1.0-sources.jar",
+          "size": 87503,
+          "sha512": "bd8dc97836848404956e89c43e8bd4d6e74b540d7bd7152d8684485e17c4268eb560ab70c01eb51f3f3eea9487f8b4eb444f3ab8ec3bb9b0b32cd7dd5bab5201",
+          "sha256": "00c6ceaaaf1cdc3c82a459fc10d8cc7d804076b0c7f5028457fe5de9cfefcc1b",
+          "sha1": "02034e2d667d2b127b6834bf0045b6a798c4c79d",
+          "md5": "9b8fa6f2b4ef753c67fdcbed2d6c3e8a"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "camera_android_debug-1.0-javadoc.jar",
+          "url": "camera_android_debug-1.0-javadoc.jar",
+          "size": 603588,
+          "sha512": "5a4a39325a59acbc383101cd3e037112b6d933242e0a223acc3f1873fc59b612bee7bf983f274e41ca94e510f220dcc227829ad63cb9a274afb93cfee1f04ef4",
+          "sha256": "d2924a02ab709f124c6b14f0caaa2f76b082db4a32b54a52b46250b8c34810dc",
+          "sha1": "07d1c143a6943b7e6a099747ec0fcf7c45677a98",
+          "md5": "eb42fe0ff6bb8c195d707070a34e5be5"
+        }
+      ]
+    }
+  ]
+}

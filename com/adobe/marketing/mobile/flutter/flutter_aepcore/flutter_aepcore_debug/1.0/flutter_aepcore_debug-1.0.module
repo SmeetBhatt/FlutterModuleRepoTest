@@ -1,0 +1,172 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.adobe.marketing.mobile.flutter.flutter_aepcore",
+    "module": "flutter_aepcore_debug",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "debugVariantDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile",
+          "module": "core",
+          "version": {
+            "requires": "3.+"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile",
+          "module": "identity",
+          "version": {
+            "requires": "3.+"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile",
+          "module": "lifecycle",
+          "version": {
+            "requires": "3.+"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile",
+          "module": "signal",
+          "version": {
+            "requires": "3.+"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_aepcore_debug-1.0.aar",
+          "url": "flutter_aepcore_debug-1.0.aar",
+          "size": 36224,
+          "sha512": "cde7dfe5ba98d4021bafabfba9560f1742ad720a5cbbdba8a5b41a8626b74dbb9051deadf88977045e805e6f8e1f260e29944756162f648672855c1a4f6d9a33",
+          "sha256": "404d4481730cc2dddfb38f9251a6f5b9475d900e8e6933bcd58325af95674969",
+          "sha1": "640545145c032309b37a6c63b8f5aed9ed33a73c",
+          "md5": "558e62cb53f26a066aedef3fd4b3cd3f"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile",
+          "module": "core",
+          "version": {
+            "requires": "3.+"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile",
+          "module": "identity",
+          "version": {
+            "requires": "3.+"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile",
+          "module": "lifecycle",
+          "version": {
+            "requires": "3.+"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile",
+          "module": "signal",
+          "version": {
+            "requires": "3.+"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_aepcore_debug-1.0.aar",
+          "url": "flutter_aepcore_debug-1.0.aar",
+          "size": 36224,
+          "sha512": "cde7dfe5ba98d4021bafabfba9560f1742ad720a5cbbdba8a5b41a8626b74dbb9051deadf88977045e805e6f8e1f260e29944756162f648672855c1a4f6d9a33",
+          "sha256": "404d4481730cc2dddfb38f9251a6f5b9475d900e8e6933bcd58325af95674969",
+          "sha1": "640545145c032309b37a6c63b8f5aed9ed33a73c",
+          "md5": "558e62cb53f26a066aedef3fd4b3cd3f"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_aepcore_debug-1.0-sources.jar",
+          "url": "flutter_aepcore_debug-1.0-sources.jar",
+          "size": 11599,
+          "sha512": "7b5de7eb6db098049e33cdb70ed92a02e4e588dd1cf047df7dca478de5f7e8bfbbbc715b5689d5e47d4552f7b54d09b9f11de705b9ebd9093c92638477ddc200",
+          "sha256": "d7cfa3bb47c31670892e3787ba408e5438a8992cbf33c77d99c5cc22e6759a66",
+          "sha1": "bd2d2900bb88b308965ed3578555c8db32b2d2ed",
+          "md5": "da46f762d6186209fb49b8804812f22c"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_aepcore_debug-1.0-javadoc.jar",
+          "url": "flutter_aepcore_debug-1.0-javadoc.jar",
+          "size": 287951,
+          "sha512": "a6bf8d695040b44eaf1d8918cb3f8877c12747568e6b79ca750ec8b7c31c3540d35137e96ae3b169db7e271bdce87672738b564ccd4c1b0d562a1b5756d1f7ea",
+          "sha256": "57c1a45da331bc8cb4ed2fd14d090ee9ce5dff13ca671a72f1aa2e3b541eef3d",
+          "sha1": "25eaac5dc728ae323d557abd443517ef79d784a7",
+          "md5": "7c206533afbbb6f5fa3429901116809b"
+        }
+      ]
+    }
+  ]
+}

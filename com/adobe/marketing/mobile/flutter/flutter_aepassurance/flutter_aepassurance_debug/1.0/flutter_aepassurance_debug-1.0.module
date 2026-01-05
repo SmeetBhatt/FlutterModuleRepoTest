@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.adobe.marketing.mobile.flutter.flutter_aepassurance",
+    "module": "flutter_aepassurance_debug",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "debugVariantDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile",
+          "module": "assurance",
+          "version": {
+            "requires": "3.+"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_aepassurance_debug-1.0.aar",
+          "url": "flutter_aepassurance_debug-1.0.aar",
+          "size": 16187,
+          "sha512": "7418595df65841fa0907bb50358096265c150820ad094250371c1801e48204df2b39c6053b9c0ad557b7e2ac0f1ed23c44bc364fed2dba0cc858929c0d6c9c7c",
+          "sha256": "9bab05b049dfdd629c8155195934b5323179c1f144b725fe6db3bab2329a9687",
+          "sha1": "66fd982eec6dbb291a95499a2fdfce801ebfa0c6",
+          "md5": "ebb90395ebbd86635a8d5db9d086a212"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile.flutter.flutter_aepcore",
+          "module": "flutter_aepcore_debug",
+          "version": {
+            "requires": "1.0"
+          }
+        },
+        {
+          "group": "com.adobe.marketing.mobile",
+          "module": "assurance",
+          "version": {
+            "requires": "3.+"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_aepassurance_debug-1.0.aar",
+          "url": "flutter_aepassurance_debug-1.0.aar",
+          "size": 16187,
+          "sha512": "7418595df65841fa0907bb50358096265c150820ad094250371c1801e48204df2b39c6053b9c0ad557b7e2ac0f1ed23c44bc364fed2dba0cc858929c0d6c9c7c",
+          "sha256": "9bab05b049dfdd629c8155195934b5323179c1f144b725fe6db3bab2329a9687",
+          "sha1": "66fd982eec6dbb291a95499a2fdfce801ebfa0c6",
+          "md5": "ebb90395ebbd86635a8d5db9d086a212"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_aepassurance_debug-1.0-sources.jar",
+          "url": "flutter_aepassurance_debug-1.0-sources.jar",
+          "size": 2698,
+          "sha512": "688ea484a61279ce049cc8c031ba16ee5c721d801aa6350e22c70f216c4d2a4c94428e7e30a31a0fde37f389e95f7d412496dd629d116866781dd91f6f8c6586",
+          "sha256": "c69545e13f7b780a7e383e61e0cf55023608b8e09ecb965169c4192cff8017bf",
+          "sha1": "9c48a3285415face3a01f23a1a4c37eeec663c55",
+          "md5": "8073963ace9db6302826ef4b15e26427"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_aepassurance_debug-1.0-javadoc.jar",
+          "url": "flutter_aepassurance_debug-1.0-javadoc.jar",
+          "size": 267027,
+          "sha512": "47f41b275eac21bfc42157c8a137258d2b557dcd46c03804d60b5204ad01223e9ce7e8485bd618b5471225fb2088832e1471d9fc941e1bfcf2029bb7708c0ba5",
+          "sha256": "210c8ee667e1c54e0b60d96e16ec418f393141a1cc5040afea3515a2ff11d6a8",
+          "sha1": "e2a5994267ecda16a32963729d15b6cd80a68537",
+          "md5": "793303b0bc49a90994b669adfcebdbf2"
+        }
+      ]
+    }
+  ]
+}

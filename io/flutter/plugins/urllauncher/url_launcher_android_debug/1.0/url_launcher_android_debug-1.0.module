@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.flutter.plugins.urllauncher",
+    "module": "url_launcher_android_debug",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "debugVariantDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "url_launcher_android_debug-1.0.aar",
+          "url": "url_launcher_android_debug-1.0.aar",
+          "size": 26190,
+          "sha512": "d714ace41acd0d3796f581deb527218a62459620066f04dc9d18954cdfbcaa3f0661d643972bd3eb864a7ebda76127b25509df59bbd88c1c4accede5bf706eef",
+          "sha256": "97f604f4ce74d104f8690685d5cf5439f3597ad72a6010f66979df6de4927d56",
+          "sha1": "45b6c8cb0a582a08ad533a18eb8a277b0a4f20f0",
+          "md5": "832c8a8cc23574cb6ae15f95c693b55b"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.13.1"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "androidx.browser",
+          "module": "browser",
+          "version": {
+            "requires": "1.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "url_launcher_android_debug-1.0.aar",
+          "url": "url_launcher_android_debug-1.0.aar",
+          "size": 26190,
+          "sha512": "d714ace41acd0d3796f581deb527218a62459620066f04dc9d18954cdfbcaa3f0661d643972bd3eb864a7ebda76127b25509df59bbd88c1c4accede5bf706eef",
+          "sha256": "97f604f4ce74d104f8690685d5cf5439f3597ad72a6010f66979df6de4927d56",
+          "sha1": "45b6c8cb0a582a08ad533a18eb8a277b0a4f20f0",
+          "md5": "832c8a8cc23574cb6ae15f95c693b55b"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "url_launcher_android_debug-1.0-sources.jar",
+          "url": "url_launcher_android_debug-1.0-sources.jar",
+          "size": 9417,
+          "sha512": "5579074d49ca9a114a2639265440b62f7b363969d656fd2d8c91bd765f510d23727204bb28352746de42e21e0c491cada59ec8b7acdf7309d2aba361e7650c8d",
+          "sha256": "6032501fc3633fe33fe949536fc254c69e3bbb75eb320b25daa13c02283f4500",
+          "sha1": "7e5f8762288243642aef2ef9edaeda72c0c4fa28",
+          "md5": "d0c3b27ae9c1e3f6104a5e5634a8f042"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "url_launcher_android_debug-1.0-javadoc.jar",
+          "url": "url_launcher_android_debug-1.0-javadoc.jar",
+          "size": 332548,
+          "sha512": "a7cbc1f923a13e21dc2bbcb7fb9c22f148979b90dd83a5bbed3093fd4b901fbd65b89e27572b088ce54e8d1407732e5a2286fdb3fabe805fb749dbb2c8719ad5",
+          "sha256": "791a1baf8d9077a2dfce6646e079611de215a8ffd7f44c601f8cb1b4a92418dd",
+          "sha1": "bc2a7c96eeaa7973367769f99c4e348c496ddac0",
+          "md5": "36e6d4a13fd6c03d55c031a2ecfcc1a1"
+        }
+      ]
+    }
+  ]
+}

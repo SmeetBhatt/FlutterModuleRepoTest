@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.google_mlkit_text_recognition",
+    "module": "google_mlkit_text_recognition_debug",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "debugVariantDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "google_mlkit_text_recognition_debug-1.0.aar",
+          "url": "google_mlkit_text_recognition_debug-1.0.aar",
+          "size": 20288,
+          "sha512": "2432e0364e7881eb03396078d3fb14c9df07afad4ecdf20bbe02217f8b7bdefe614e22a5a3cab51074b0c7bd8742dcd47c72bb8c239b5f2840e5f9e503f58753",
+          "sha256": "15cd0aa0db45d337b14539b9b67ae35ac447cd55321ee70b8fd04932d3b24ec8",
+          "sha1": "32919ec3b57687c61a476355d7881c757b79d241",
+          "md5": "4d9f96ee5d3c98899c5882c8ac4acd7a"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "com.google.mlkit",
+          "module": "text-recognition",
+          "version": {
+            "requires": "16.0.1"
+          }
+        },
+        {
+          "group": "com.google_mlkit_commons",
+          "module": "google_mlkit_commons_debug",
+          "version": {
+            "requires": "1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "google_mlkit_text_recognition_debug-1.0.aar",
+          "url": "google_mlkit_text_recognition_debug-1.0.aar",
+          "size": 20288,
+          "sha512": "2432e0364e7881eb03396078d3fb14c9df07afad4ecdf20bbe02217f8b7bdefe614e22a5a3cab51074b0c7bd8742dcd47c72bb8c239b5f2840e5f9e503f58753",
+          "sha256": "15cd0aa0db45d337b14539b9b67ae35ac447cd55321ee70b8fd04932d3b24ec8",
+          "sha1": "32919ec3b57687c61a476355d7881c757b79d241",
+          "md5": "4d9f96ee5d3c98899c5882c8ac4acd7a"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "google_mlkit_text_recognition_debug-1.0-sources.jar",
+          "url": "google_mlkit_text_recognition_debug-1.0-sources.jar",
+          "size": 3369,
+          "sha512": "9a3874f0c3a3cb33b6a22df18548da19b3aa4c3c76936d92b7676da8a8e1e65ca29d1c71c0e88c5496e44828e31326976776a5bba0e4c03bd64372b871dd768f",
+          "sha256": "4b1a3664263e52fa0da9eeb513cb82393d3cd0efb5348a5b8e758ee8f9d810eb",
+          "sha1": "32e98dc5123bab4e9bca1196a9eaadbeef90f84a",
+          "md5": "187ce92bad06e9a79a1aa5092a51989b"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "google_mlkit_text_recognition_debug-1.0-javadoc.jar",
+          "url": "google_mlkit_text_recognition_debug-1.0-javadoc.jar",
+          "size": 270725,
+          "sha512": "f7b95259edf3db8a4c9387b274a5d53a3e469bf709ae2ffae9333f9bb868a2594e977e1c40582c4d8c0eef1d6563b9821f56180abc258da6a8a5a93fc8e04f28",
+          "sha256": "74ad2f80830af256351441b6e5e1454f399f3e1d30f2006f651f4f7a2564a17a",
+          "sha1": "3302244afe574d0244ea64145b0501e25471ef7a",
+          "md5": "a871ffa9346f2b6fb13e479f04e464de"
+        }
+      ]
+    }
+  ]
+}

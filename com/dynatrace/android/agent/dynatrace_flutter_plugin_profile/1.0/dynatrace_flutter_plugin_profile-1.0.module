@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.dynatrace.android.agent",
+    "module": "dynatrace_flutter_plugin_profile",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "profileVariantProfileApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dynatrace_flutter_plugin_profile-1.0.aar",
+          "url": "dynatrace_flutter_plugin_profile-1.0.aar",
+          "size": 12084,
+          "sha512": "c61fe57bc33587064849bbf1b9be45047ae8f8334804ae4b04f73e5516fc19fb73c587ee79a22fe2621cff8a5f413fc71a843a6751148abbfdc3b010399adf21",
+          "sha256": "b227f394b9dab6c4f809d2aaea58df9294a95ffaad4aa934955563919b1f5c71",
+          "sha1": "f59139fea22ea297bc9a3210af04ad47bc37496e",
+          "md5": "f0b4df5876f8d9c26f6026bfb3bb19dc"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "com.dynatrace.agent",
+          "module": "agent-android",
+          "version": {
+            "requires": "8.301.1.1004"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dynatrace_flutter_plugin_profile-1.0.aar",
+          "url": "dynatrace_flutter_plugin_profile-1.0.aar",
+          "size": 12084,
+          "sha512": "c61fe57bc33587064849bbf1b9be45047ae8f8334804ae4b04f73e5516fc19fb73c587ee79a22fe2621cff8a5f413fc71a843a6751148abbfdc3b010399adf21",
+          "sha256": "b227f394b9dab6c4f809d2aaea58df9294a95ffaad4aa934955563919b1f5c71",
+          "sha1": "f59139fea22ea297bc9a3210af04ad47bc37496e",
+          "md5": "f0b4df5876f8d9c26f6026bfb3bb19dc"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dynatrace_flutter_plugin_profile-1.0-sources.jar",
+          "url": "dynatrace_flutter_plugin_profile-1.0-sources.jar",
+          "size": 6180,
+          "sha512": "5decf16959d97d9007ff3769592c9a854e525c84a0727b4c80fd60181c83eb7593d824efc95f5602dd232e05510cc0d7933394974e5a28575eb5e8b200d6aad3",
+          "sha256": "f2e3e6bd8672a7db1be7aec98c2793cc37611cee5672e755e9ce3de368e0e69e",
+          "sha1": "2b4754e8c6af010897907b71bf7a40e72128f794",
+          "md5": "f9a76478fa705c0edfeb11ea094a02c4"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dynatrace_flutter_plugin_profile-1.0-javadoc.jar",
+          "url": "dynatrace_flutter_plugin_profile-1.0-javadoc.jar",
+          "size": 282227,
+          "sha512": "b643c2dcf627b4162f378e98605f736e233ca6fe2804e1f51c838b013ee3cbf047a94bed396701e7b47c2a99b9c3c25577a4e5218c37a78cd0fa3a97a2123f6d",
+          "sha256": "199c64a0899ae5e86e8a12da0daecd44f1a67882f06ced6f87cee59692808529",
+          "sha1": "e82030f766e6de3a2dd36357ebc2a33ad7174657",
+          "md5": "35c77a6ec897c7ec17676bcd64a3de44"
+        }
+      ]
+    }
+  ]
+}

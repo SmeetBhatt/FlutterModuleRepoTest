@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.pichillilorenzo.flutter_inappwebview_android",
+    "module": "flutter_inappwebview_android_profile",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "profileVariantProfileApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_inappwebview_android_profile-1.0.aar",
+          "url": "flutter_inappwebview_android_profile-1.0.aar",
+          "size": 523801,
+          "sha512": "a114c7127027c8470109b3712a6268b40a84595dc38ea32754a1b468b38e23ef39dc9fe9b047c9ab13fce5f426a6bd4ae426096ff021fa56c7cc6d3a5ad645dc",
+          "sha256": "32315e26f11e73230d79cd160b47a049f77ad856d7681b50d04bc894496d9d72",
+          "sha1": "e636fbafe033d1529c07e109bb99cd5f9843420f",
+          "md5": "9bba33d14dffb78afc889da11c186177"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "androidx.webkit",
+          "module": "webkit",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "androidx.browser",
+          "module": "browser",
+          "version": {
+            "requires": "1.8.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "androidx.swiperefreshlayout",
+          "module": "swiperefreshlayout",
+          "version": {
+            "requires": "1.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_inappwebview_android_profile-1.0.aar",
+          "url": "flutter_inappwebview_android_profile-1.0.aar",
+          "size": 523801,
+          "sha512": "a114c7127027c8470109b3712a6268b40a84595dc38ea32754a1b468b38e23ef39dc9fe9b047c9ab13fce5f426a6bd4ae426096ff021fa56c7cc6d3a5ad645dc",
+          "sha256": "32315e26f11e73230d79cd160b47a049f77ad856d7681b50d04bc894496d9d72",
+          "sha1": "e636fbafe033d1529c07e109bb99cd5f9843420f",
+          "md5": "9bba33d14dffb78afc889da11c186177"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_inappwebview_android_profile-1.0-sources.jar",
+          "url": "flutter_inappwebview_android_profile-1.0-sources.jar",
+          "size": 231788,
+          "sha512": "63ae93b7244bb59a0763b65c97085d06c168d5ea44a4b686a86eaddad571bf9639863511859236eca3c624706ac49c7237e7c368aca31cf49f2cc215355c7bb8",
+          "sha256": "e0a8bc77e721822d5469997c90998e0a27bec29b325af64f337f62d49d6c8de5",
+          "sha1": "5e85d901572c96a75cb2a0c7cfbcafeaba10d292",
+          "md5": "566ee20a7861673511603956b32e198d"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_inappwebview_android_profile-1.0-javadoc.jar",
+          "url": "flutter_inappwebview_android_profile-1.0-javadoc.jar",
+          "size": 1169926,
+          "sha512": "615b14d9f1c83bc883e38bb9897474e59c55c54b31ec6418e42334890518af3419f8e1fa41b5e7b0877609603cac6253e99ffbbc5691f7f585b771bc5fcd861d",
+          "sha256": "0d450c670978eb0499549fa0b29de2e57a3f59df044b46e279a9d83444a537e1",
+          "sha1": "30e78abf755453c1d0430ec6de737ad24988cf24",
+          "md5": "ef2d9b49b50914c6e0770d9f59aa485b"
+        }
+      ]
+    }
+  ]
+}

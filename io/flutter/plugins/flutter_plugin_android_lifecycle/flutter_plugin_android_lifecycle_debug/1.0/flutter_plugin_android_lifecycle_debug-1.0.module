@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.flutter.plugins.flutter_plugin_android_lifecycle",
+    "module": "flutter_plugin_android_lifecycle_debug",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "debugVariantDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_plugin_android_lifecycle_debug-1.0.aar",
+          "url": "flutter_plugin_android_lifecycle_debug-1.0.aar",
+          "size": 5359,
+          "sha512": "c5276e9e3acfe69184e8b499e28805208942d80b60757080f44e49f3abd7733dabcabf37eea0e3946a54330d8257057f3703bf584eb8c6340fb56523e145cee9",
+          "sha256": "698a882c5ed4cde941490e475b46de741fb8ec539eb21fba894d00cdc42dc637",
+          "sha1": "293bba17199d1e8148de8042ac130acc55a13efd",
+          "md5": "a0d17205945cfe2f0fd275701625b4bd"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_debug",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_plugin_android_lifecycle_debug-1.0.aar",
+          "url": "flutter_plugin_android_lifecycle_debug-1.0.aar",
+          "size": 5359,
+          "sha512": "c5276e9e3acfe69184e8b499e28805208942d80b60757080f44e49f3abd7733dabcabf37eea0e3946a54330d8257057f3703bf584eb8c6340fb56523e145cee9",
+          "sha256": "698a882c5ed4cde941490e475b46de741fb8ec539eb21fba894d00cdc42dc637",
+          "sha1": "293bba17199d1e8148de8042ac130acc55a13efd",
+          "md5": "a0d17205945cfe2f0fd275701625b4bd"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_plugin_android_lifecycle_debug-1.0-sources.jar",
+          "url": "flutter_plugin_android_lifecycle_debug-1.0-sources.jar",
+          "size": 3117,
+          "sha512": "9328e8e71c04efc7714139659f803b17e25695ba5ec6133af72f95d5bb7935e3fdcef41c77020a8ed8eaf3dbd6dc056e352b5c58e343e93e473510e8463862db",
+          "sha256": "caf6201d576a4ed203f0a214be400bc4dbb16cb8751b4fa7f5065806b4f8f3ae",
+          "sha1": "763378d74de63af4181d6c2a6609da9a6fe0ffc7",
+          "md5": "3bf5d416158e81ee7c2d2412121f6db5"
+        }
+      ]
+    },
+    {
+      "name": "debugVariantDebugJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_plugin_android_lifecycle_debug-1.0-javadoc.jar",
+          "url": "flutter_plugin_android_lifecycle_debug-1.0-javadoc.jar",
+          "size": 273852,
+          "sha512": "c145bced76c2449e0ec1e0db8a20c9055697bf330b3d826e0fc283c4d6df117afa03288172a26f3ff5ed788381150cd67b7ee02d5c2e397950fac16fd7d261f9",
+          "sha256": "ca29dd482c461275855c4fe9922a98a6b37e38bf36d6f04bc4ee23c5ba7c8747",
+          "sha1": "f8f9082ce19e23ea5c9c293a4a85fbf6cc756cb0",
+          "md5": "72d9a9de121209cae7c4f63cd6c237ca"
+        }
+      ]
+    }
+  ]
+}

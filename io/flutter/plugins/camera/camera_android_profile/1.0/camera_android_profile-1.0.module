@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.flutter.plugins.camera",
+    "module": "camera_android_profile",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "profileVariantProfileApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "camera_android_profile-1.0.aar",
+          "url": "camera_android_profile-1.0.aar",
+          "size": 161306,
+          "sha512": "e36d6972609ddf0fd4390966f66ead5da2410f4e426d82ea970f7bb97a6765d6956d69a3085382fcfd17f31e3c414f620e7f54522fdbfbaa5b112e3f54ba694e",
+          "sha256": "5496854b4e8e361e3864d3eb80f631ca0c2b47b67768845db29353847d72d207",
+          "sha1": "86386d00db0e47a7daaec15971c51af1128ee26e",
+          "md5": "66cf27e295c062b8a91380b12efbb360"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "io.flutter.plugins.flutter_plugin_android_lifecycle",
+          "module": "flutter_plugin_android_lifecycle_profile",
+          "version": {
+            "requires": "1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "camera_android_profile-1.0.aar",
+          "url": "camera_android_profile-1.0.aar",
+          "size": 161306,
+          "sha512": "e36d6972609ddf0fd4390966f66ead5da2410f4e426d82ea970f7bb97a6765d6956d69a3085382fcfd17f31e3c414f620e7f54522fdbfbaa5b112e3f54ba694e",
+          "sha256": "5496854b4e8e361e3864d3eb80f631ca0c2b47b67768845db29353847d72d207",
+          "sha1": "86386d00db0e47a7daaec15971c51af1128ee26e",
+          "md5": "66cf27e295c062b8a91380b12efbb360"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "camera_android_profile-1.0-sources.jar",
+          "url": "camera_android_profile-1.0-sources.jar",
+          "size": 87491,
+          "sha512": "0ba1c24916ad6c9c73210517687c41b19c5fa68416b8e4350df2f8de0ee49c80b42044dcec72ed0715055e4255d9565a5a33ddd2d6b3acb3811f4b510434e916",
+          "sha256": "c7caebd7f53fdfc4bf56a66115aab51a27b4e03afd7435e6f8d54654fe786581",
+          "sha1": "100c706a0864589a685085962fd251f10bf60a21",
+          "md5": "291ebd9a775633892e7c4b6c5084b181"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "camera_android_profile-1.0-javadoc.jar",
+          "url": "camera_android_profile-1.0-javadoc.jar",
+          "size": 603575,
+          "sha512": "e823664b67c0a9eb519a3c333fda0f75d2d054db56a852ac0f5c2dc78d0d2939b4caf9daf920a5d6b0e9eaa27d86e6e4399255721b16e9f7523bc8b63615c3d6",
+          "sha256": "72d3f4e0466c2e6eb5ba6d63291d81a8932f6c99fd72f6836dd865365f5e0fe6",
+          "sha1": "b4d3712dc97ff7e54bd6df45dbace485e5c33339",
+          "md5": "4520a9b24959b876225a8c8ef50c7bb5"
+        }
+      ]
+    }
+  ]
+}

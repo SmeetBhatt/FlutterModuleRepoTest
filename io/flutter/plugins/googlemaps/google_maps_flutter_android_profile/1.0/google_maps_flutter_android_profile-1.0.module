@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.flutter.plugins.googlemaps",
+    "module": "google_maps_flutter_android_profile",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "profileVariantProfileApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "google_maps_flutter_android_profile-1.0.aar",
+          "url": "google_maps_flutter_android_profile-1.0.aar",
+          "size": 218501,
+          "sha512": "313323736722160bdef899a0625f86cfc8fa217270e51336dd1677b090abdbae295b7a9dd740904d00b4803a28814954fe17e7b245e161288bb6b26a91d342f5",
+          "sha256": "5487d0f12a2c4faf7b2af275481985e797fc84098692190f69358537305eb9e4",
+          "sha1": "c301a869d22e81810720fa423ff13a00b97f97a0",
+          "md5": "28cef5c2cd541d35ebbe488f7b0bec50"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-maps",
+          "version": {
+            "requires": "18.2.0"
+          }
+        },
+        {
+          "group": "com.google.maps.android",
+          "module": "android-maps-utils",
+          "version": {
+            "requires": "3.6.0"
+          }
+        },
+        {
+          "group": "io.flutter.plugins.flutter_plugin_android_lifecycle",
+          "module": "flutter_plugin_android_lifecycle_profile",
+          "version": {
+            "requires": "1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "google_maps_flutter_android_profile-1.0.aar",
+          "url": "google_maps_flutter_android_profile-1.0.aar",
+          "size": 218501,
+          "sha512": "313323736722160bdef899a0625f86cfc8fa217270e51336dd1677b090abdbae295b7a9dd740904d00b4803a28814954fe17e7b245e161288bb6b26a91d342f5",
+          "sha256": "5487d0f12a2c4faf7b2af275481985e797fc84098692190f69358537305eb9e4",
+          "sha1": "c301a869d22e81810720fa423ff13a00b97f97a0",
+          "md5": "28cef5c2cd541d35ebbe488f7b0bec50"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "google_maps_flutter_android_profile-1.0-sources.jar",
+          "url": "google_maps_flutter_android_profile-1.0-sources.jar",
+          "size": 70552,
+          "sha512": "b99600256587e26ebbf73195d439715cc4fcbf28450f242a7aa50d101141ece8fd90141e19b63efd94e1965f01b5978ba2af18878324c5c2abcfbeff947fbe27",
+          "sha256": "572a67d13a083834b2de0c67be80219d860b25e5da5675517dfd9f334085ab00",
+          "sha1": "a46ab834853c08d3eae80eb658fe62b2d6eeb04e",
+          "md5": "97bd3793d2a1bda9178c23a598932012"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "google_maps_flutter_android_profile-1.0-javadoc.jar",
+          "url": "google_maps_flutter_android_profile-1.0-javadoc.jar",
+          "size": 662134,
+          "sha512": "cebbb40f6333e943f9b32253a7f6227c5108f032dea060f110170a519a91d1f33f0268ff3c795297a520739cb06032b0b31ba4f62e72d327de1a3f7444649410",
+          "sha256": "ba7d4f0f8430da497cd9c9868eea912b2d2a6e9675eca042a75d744e51b00604",
+          "sha1": "ed15d06683f32d8324bc8a2a69ad813a97f8adf7",
+          "md5": "a07a4c67f9df830b50dae9da0a7628d0"
+        }
+      ]
+    }
+  ]
+}

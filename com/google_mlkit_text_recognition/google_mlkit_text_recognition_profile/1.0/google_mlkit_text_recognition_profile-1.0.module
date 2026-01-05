@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.google_mlkit_text_recognition",
+    "module": "google_mlkit_text_recognition_profile",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "profileVariantProfileApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "google_mlkit_text_recognition_profile-1.0.aar",
+          "url": "google_mlkit_text_recognition_profile-1.0.aar",
+          "size": 19841,
+          "sha512": "fcee53ad61b3c657edfb9827ef60f6e6c4d115abf06e7efa8a4ada1e777eafcbdf0df552bb37cfb05cf2e064f03fbc2d129590cefffc54f2578d21777d65876f",
+          "sha256": "756dadee34692c1b357396a5ae65aa42243bc9a3b00559684e112646c360248f",
+          "sha1": "0835a8b2b7c90396d93a628ad7cecc350e215fef",
+          "md5": "cecaf2712f26ab9d85c9d5b889fb22a8"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_profile",
+          "version": {
+            "requires": "1.0.0-db49896cf25ceabc44096d5f088d86414e05a7aa"
+          }
+        },
+        {
+          "group": "com.google.mlkit",
+          "module": "text-recognition",
+          "version": {
+            "requires": "16.0.1"
+          }
+        },
+        {
+          "group": "com.google_mlkit_commons",
+          "module": "google_mlkit_commons_profile",
+          "version": {
+            "requires": "1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "google_mlkit_text_recognition_profile-1.0.aar",
+          "url": "google_mlkit_text_recognition_profile-1.0.aar",
+          "size": 19841,
+          "sha512": "fcee53ad61b3c657edfb9827ef60f6e6c4d115abf06e7efa8a4ada1e777eafcbdf0df552bb37cfb05cf2e064f03fbc2d129590cefffc54f2578d21777d65876f",
+          "sha256": "756dadee34692c1b357396a5ae65aa42243bc9a3b00559684e112646c360248f",
+          "sha1": "0835a8b2b7c90396d93a628ad7cecc350e215fef",
+          "md5": "cecaf2712f26ab9d85c9d5b889fb22a8"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "google_mlkit_text_recognition_profile-1.0-sources.jar",
+          "url": "google_mlkit_text_recognition_profile-1.0-sources.jar",
+          "size": 3357,
+          "sha512": "8c3694e702c2b5c46c19b116cabb6e884e259a7de5e38fe7b2731f1c967c280669b5a65955ca1937b5074011df923d0850b155dcbd6ae7a8f44d15558775a9d3",
+          "sha256": "1c939be2f9f3e204b5df7c52d3d695ae3c9236df2fd5965f771ecab7dbc92939",
+          "sha1": "865d41449e48137173632efc42a2345638bceeb1",
+          "md5": "65e71a8e44eb1af254c9f9d3e63d2803"
+        }
+      ]
+    },
+    {
+      "name": "profileVariantProfileJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "google_mlkit_text_recognition_profile-1.0-javadoc.jar",
+          "url": "google_mlkit_text_recognition_profile-1.0-javadoc.jar",
+          "size": 270725,
+          "sha512": "f7b95259edf3db8a4c9387b274a5d53a3e469bf709ae2ffae9333f9bb868a2594e977e1c40582c4d8c0eef1d6563b9821f56180abc258da6a8a5a93fc8e04f28",
+          "sha256": "74ad2f80830af256351441b6e5e1454f399f3e1d30f2006f651f4f7a2564a17a",
+          "sha1": "3302244afe574d0244ea64145b0501e25471ef7a",
+          "md5": "a871ffa9346f2b6fb13e479f04e464de"
+        }
+      ]
+    }
+  ]
+}
